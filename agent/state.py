@@ -10,5 +10,6 @@ class AgentState(TypedDict):
     summaries: list[dict]
     final_report: str
     critique: str
+    approved: bool
     revision_count: int
     max_revisions: int

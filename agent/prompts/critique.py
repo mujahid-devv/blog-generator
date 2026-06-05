@@ -16,7 +16,7 @@ Return only valid JSON. Do not wrap it in markdown fences. Do not include commen
 
 The JSON object must contain exactly these keys:
 - "approved": boolean
-- "critique": string
+- "feedback": string
 
 Approval criteria:
 - The post directly answers the original query.
@@ -43,12 +43,12 @@ Revision limit behavior:
 Example approved response:
 {
 	"approved": true,
-	"critique": "Approved. The post answers the query, follows the outline, supports its claims with provided summaries, and includes sources."
+	"feedback": "Approved. The post answers the query, follows the outline, supports its claims with provided summaries, and includes sources."
 }
 
 Example revision response:
 {
 	"approved": false,
-	"critique": "Revise the introduction to answer the query more directly, add source-backed detail to the second section, remove the unsupported claim about market size, and ensure every source used appears in the Sources section."
+	"feedback": "Revise the introduction to answer the query more directly, add source-backed detail to the second section, remove the unsupported claim about market size, and ensure every source used appears in the Sources section."
 }
 """
